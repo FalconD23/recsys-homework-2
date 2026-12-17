@@ -1,0 +1,28 @@
+# Local input, derived artifacts and fit results
+data/
+cache/
+zen_dataset/
+*.gz
+*.zip
+*.csv
+*.parquet
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.joblib
+*.pt
+*.bin
+*.model
+*.cbm
+*.onnx
+*.weights
+# Environments and caches
+.venv*/
+venv/
+.env
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
